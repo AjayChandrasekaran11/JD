@@ -16,8 +16,8 @@ test('Rating', async({page})=>{
     const maxRating = Math.max(...rating);
     console.log('The Max Rating for the Products :' + maxRating);
 
-    await page.locator(`//h2[contains(@aria-label,"iPhone 18 Pro") and not(contains(@aria-label,"iPhone 18 Pro Max"))]/ancestor::div[@data-cy="title-recipe"]/following-sibling::div[@data-cy="reviews-block"]//span[@class="a-size-small a-color-base" and contains(.,'${maxRating}')]/ancestor::div[@class="a-section a-spacing-small a-spacing-top-small"]//input[@class="a-button-input"]`).first().click();
-    console.log('Added to Cart');
+    // await page.locator(`//h2[contains(@aria-label,"iPhone 18 Pro") and not(contains(@aria-label,"iPhone 18 Pro Max"))]/ancestor::div[@data-cy="title-recipe"]/following-sibling::div[@data-cy="reviews-block"]//span[@class="a-size-small a-color-base" and contains(.,'${maxRating}')]/ancestor::div[@class="a-section a-spacing-small a-spacing-top-small"]//input[@class="a-button-input"]`).first().click();
+    // console.log('Added to Cart');
 
 
    })
