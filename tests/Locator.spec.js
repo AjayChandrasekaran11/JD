@@ -6,7 +6,7 @@ test('Locator', async({page})=>{
     await page.locator('#user-name').fill('error_user');
     await page.locator('#password').fill('secret_sauce');
     await page.locator('.submit-button.btn_action').click();
-    await page.waitForTimeout(2000);
+    await page.waitForTimeout(5000);
     
     await page.screenshot({path: 'Screenshot/Sauce.png'});
 
